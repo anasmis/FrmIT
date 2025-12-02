@@ -10,6 +10,9 @@ def calculatrice():
 
     def divide(x, y):
         return x / y
+    
+    def carree(x):
+        return x * x
 
     return add, subtract, multiply, divide
 
